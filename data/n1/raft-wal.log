@@ -1,0 +1,4 @@
+{"index":1,"term":53,"command":"{\"op\":\"put\",\"key\":\"a\",\"value\":\"1\"}"}
+{"index":2,"term":53,"command":"{\"op\":\"put\",\"key\":\"a\",\"value\":\"1\"}"}
+{"index":3,"term":53,"command":"{\"op\":\"del\",\"key\":\"a\"}"}
+{"index":4,"term":53,"command":"{\"op\":\"del\",\"key\":\"a\"}"}
